@@ -1,0 +1,135 @@
+{
+  "customerDetails": {
+	"activationMode": "NA",
+    "salutation": "Ms.",
+    "firstName": "${CUSTOMER_FIRST_NAME_HEX}",
+    "middleName": "616263",
+    "lastName": "${CUSTOMER_LAST_NAME_HEX}",
+    "gender": "46",
+    "nationality": "494e",
+    "birthPlace": "4d756d626169",
+    "maritalStatus": null,
+    "spouseName": "416e69746120536861726d61",
+    "fatherName": "53757265736820536861726d61",
+    "profession": "456e67696e656572",
+    "education": "4772616475617465",
+    "dateOfBirth": "31342d4a414e2d32303236",
+    "creditScore": 780,
+    "employerName": "41424320546563686e6f6c6f6769657320507674204c7464",
+    "employeeId": "454d5031303031",
+    "department": "4954",
+    "designation": "53656e696f7220446576656c6f706572",
+    "partyType": "I",
+    "custSegmentCode": "IP",
+    "mktSgmtTypeCode": "E1",
+    "custTypeCode": "I",
+    "custSubTypeCode": "IP",
+    "isPANIndiaFlag": true,
+    "taxExemptFlag": false,
+    "lacCode": 1234567,
+    "circleId": 2,
+    "registeredEmailId": "${CUSTOMER_EMAIL_HEX}",
+    "customerCharacteristics": [
+      {
+        "name": "PreferredCustomer",
+        "valueType": "String",
+        "value": "Yes"
+      }
+    ],
+    "identification": [
+      {
+        "documentNum": "313233343132333431323334",
+        "identificationType": "AAD",
+        "documentType": "",
+        "issueDate": "01-JAN-2015",
+        "expiryDate": "01-JAN-2035",
+        "issuingAuth": "5549444149",
+        "placeOfIssue": "4d756d626169",
+        "attachmentURL": "https://filenet/sample/aadhar.pdf",
+        "remarks": "Verified original"
+      }
+    ]
+  },
+  "contactDetails": [
+    {
+      "contactRole": "46616d696c79",
+      "salutation": "Ms.",
+      "firstName": "${CUSTOMER_FIRST_NAME_HEX}",
+      "middleName": "616263",
+      "lastName": "${CUSTOMER_LAST_NAME_HEX}",
+      "nationality": "494e",
+      "profession": "456e67696e656572",
+      "education": "4772616475617465",
+      "hobby": "437269636b6574",
+      "spouseName": "416e69746120536861726d61",
+      "fatherName": "53757265736820536861726d61",
+      "dateOfBirth": "31342d4a414e2d31393930",
+      "gender": "4d",
+      "employerName": "41424320546563686e6f6c6f6769657320507674204c7464",
+      "department": "4954",
+      "designation": "53656e696f7220446576656c6f706572",
+      "bloodGroup": "4f2b",
+      "contactNumber": "39383736353433323130",
+      "kycFlag": true,
+      "remarks": "5072696d61727920636f6e74616374",
+      "contactMedium": {
+        "preCntctMedTypCd": "WHATSAPP",
+        "mobileContact": "39383736353433323130",
+        "emailIdPersonal": "726168756c2e736861726d6140676d61696c2e636f6d",
+        "emailIdOfficial": "726168756c736861726d6140676d61696c2e636f6d",
+        "preferredContactTime": "DAY",
+        "prefContactLang": "EN",
+        "alternateMobileContact": "39313233343536373830",
+        "suppressCallsFlag": false,
+        "suppressMailFlag": false,
+        "suppressSMSFlag": false,
+        "suppressWhatsApp": false
+      },
+      "contactIdentification": [
+        {
+          "documentNum": "444c31323334353637383930",
+          "identificationType": "DL",
+          "issueDate": "10-MAR-2018",
+          "expiryDate": "10-MAR-2038",
+          "issuingAuth": "52544f204d756d626169",
+          "placeOfIssue": "4d756d626169",
+          "attachmentURL": "68747470733a2f2f66696c656e65742f73616d706c652f646c2e706466",
+          "remarks": "56616c696420444c",
+          "attrs": [
+            {
+              "name": "VehicleType",
+              "value": "4c4d56"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "addressDetails": [
+    {
+      "addressType": "PERMANENT",
+      "addressLine1": "466c6174203130312c2053756e7368696e652041706172746d656e7473",
+      "addressLine2": "4d4720526f6164",
+      "addressLine3": "416e64686572692045617374",
+      "landmark": "4e656172204d6574726f2053746174696f6e",
+      "city": "Mumbai",
+      "state": "MH",
+      "postalCode": 400069,
+      "country": "494e44",
+      "costCentreCode": "CC1001",
+      "latitude": "19.1197",
+      "longitude": "72.8464",
+      "poaType": "ADR",
+      "poaIssueAuth": "5549444149",
+      "poaNumber": "313233343132333431323334",
+      "poaIssuePlace": "4d756d626169",
+      "poaIssueDate": "31302d4a414e2d32303135",
+      "attrs": [
+        {
+          "name": "ResidenceType",
+          "value": "Owned"
+        }
+      ]
+    }
+  ]
+}

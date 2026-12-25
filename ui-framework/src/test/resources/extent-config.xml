@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+  <configuration>
+    <theme>standard</theme>
+    <documentTitle>CRM Automation Report</documentTitle>
+    <reportName>Regression Suite</reportName>
+    <encoding>UTF-8</encoding>
+  </configuration>
+</extentreports>

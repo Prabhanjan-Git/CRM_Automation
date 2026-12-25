@@ -1,0 +1,50 @@
+{
+  "dashboardSearch": {
+    "serviceRequest": "MUM-S00000050218",
+    "interactionId": "MUM-000000000917",
+    "msisdn": "9878998345"
+  },
+  "customerCommunication": {
+    "msisdn": "9878998345",
+    "senderId": "donotreply@vodafoneidea.com",
+    "receiptId": "test@tcs.com",
+    "subject": "low data alert"
+  },
+  "notification": {
+    "templateName": "OTP-SMS-EVENT",
+    "srNumber": "MUM-S00000002251",
+    "otp": "876543"
+  },
+  "cust_type": {
+      "foreign_customer": "9878529179",
+      "suspended_inactive_customer": "9810783892",
+	  "suspended": "8716947509",
+      "active_customer": "9496095942",
+      "vbs_retail_residential_customer": "9082345678",
+	  "non_existing_customer": "9876543210"
+
+    },
+  "pinPuk": {
+      "single_puk_customer": "9082345678",
+      "all_pin_puk_customer": "9082345678",
+      "ir_purge_customer": "9322790710",
+      "service_request_customer": "9082345678",
+      "communication_sms_customer": "9082345678",
+      "visa_extension_customer": "9878529179",
+      "vvip_hni_customer": "9496095942",
+      "authentication_failure_customer": "9496095942",
+      "ims_success_customer": "9082345678",
+      "ims_invalid_detail_customer": "9496095942",
+      "auto_sr_customer": "9082345678",
+      "calling_contact_number": "8716947509",
+      "handset_sim_lost_customer": "9878529179",
+      "ims_server_error_customer": "9082345678"
+  },
+  "updateProfile": {
+      "updateContact": "8766516237",
+      "pwdDraft": "9766516237",
+      "pwd": "CHANGE_ME",
+      "success": "7829645904",
+      "temp": "9896515236"
+  }
+}

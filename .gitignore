@@ -1,0 +1,43 @@
+# Maven
+**/target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+execution-logs/
+*.log
+
+# Reports
+ui-framework/test-output/
+ui-framework/allure-results/
+ui-framework/allure-report/
+ui-framework/extent-reports/
+
+# Drivers (optional)
+drivers/*.exe
+drivers/*.zip
+
+# Environment Files
+env/
+*.env
+
+# Java
+**/*.class
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# --- added: private infrastructure manifests (never publish) ---
+ui-framework/crm-portal-kubernetes/

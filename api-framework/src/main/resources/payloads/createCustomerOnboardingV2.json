@@ -1,0 +1,312 @@
+{
+    "header": {
+        "correlationId": "${CORRELATION_ID}",
+        "serviceName": "postpaidCustomerOnboarding",
+        "circleID": "2",
+        "channelID": "CPOS"
+    },
+    "orderClassification": {
+        "externalReferenceId": "${EXTERNAL_REFERENCE_ID}",
+        "orderType": "INDIVIDUAL",
+        "orderSubType": "NORMAL",
+        "orderSubSubType": "",
+        "activationMode": "EKYC",
+        "activationType": "INDIVIDUAL",
+        "activationSubType": "NORMAL",
+        "preToPostSrNumber": "",
+        "priority": "P1",
+        "orderDate": "25/08/2026 14:08:55"
+    },
+    "customerDetails": {
+        "@type": "Individual",
+        "title": "Mr.",
+        "firstName": "Sushant",
+        "middleName": "",
+        "lastName": "Singh",
+        "gender": "M",
+        "nationality": "I",
+        "birthPlace": "Mumbai",
+        "maritalStatus": "S",
+        "birthDate": "15/09/2000",
+        "spouseName": "",
+        "fatherName": "Shrawan Singh",
+        "anniversaryDate": null,
+        "custTypeCode": "CN",
+        "custSubTypeCode": "IDVL",
+        "registeredEmailId": "${EMAIL_ID}",
+        "alternateMobileNumber": "7829645901",
+        "customerCharacteristic": [
+            {
+                "name": "Occupation",
+                "value": "Engineer"
+            }
+        ],
+        "identification": [
+            {
+                "id": "123412341234",
+                "identificationType": "AAD",
+                "issueDate": "25/08/2026 14:08:55",
+                "expirationDate": null,
+                "issuingAuthority": "UIDAI",
+                "placeOfIssue": "Mumbai",
+                "idType": "POI",
+                "identificationCharacteristic": [
+                    {
+                        "name": "Verified",
+                        "value": "Y"
+                    }
+                ]
+            }
+        ],
+        "alternateEmailId": "test.user@example.com"
+    },
+    "addressDetails": [
+        {
+            "id": "ADDR001",
+            "role": "Permanent",
+            "@type": "GeographicAddress",
+            "address": {
+                "houseNumber": "101",
+                "streetName": "MG Road",
+                "careOf": "Sushant Singh",
+                "landmark": "City Mall",
+                "area": "Kasarwadavali",
+                "district": "Thane",
+                "city": "Mumbai",
+                "state": "MH",
+                "postalcode": "400001",
+                "country": "IN",
+                "address1": "Flat 101, ABC Residency",
+                "costCentreCode": "",
+                "poaType": "AAD",
+                "poaIssueAuth": "UIDAI",
+                "poaNumber": "123412341234",
+                "poaIssuePlace": "Mumbai",
+                "poaIssueDate": "25/08/2026 14:08:55",
+                "geographicLocation": {
+                    "latitude": 19.0760,
+                    "longitude": 72.8777
+                }
+            },
+            "addressCharacteristic": [
+                {
+                    "name": "ResidenceType",
+                    "value": "Owned"
+                }
+            ]
+        }
+    ],
+    "accountDetails": {
+        "@type": "BillingAccount",
+        "accountName": "John Doe",
+        "billStructure": {
+            "billingCycleId": "01",
+            "currency": "1",
+            "paymentStatus": "Active",
+            "description": "Postpaid Billing Account",
+            "billLanguageId": "EN",
+            "billFormatId": "BE",
+            "chargePatternId": 1,
+            "deliveryMode": "1",
+            "billTypeId": "ITEMIZED",
+            "billable": "Y"
+        },
+        "contactMedium": [
+            {
+                "@type": "EmailContact",
+                "preferred": true,
+                "emailAddress": "john.doe@email.com"
+            }
+        ],
+        "creditProfile": {
+            "creditLimitAmount": 5000,
+            "creditLimitUnits": "INR",
+            "creditLimitType": "FL",
+            "creditClass": "A",
+            "riskCategory": "LR",
+            "creditStatus": "ACTIVE"
+        },
+        "paymentMethod": {
+            "id": "5001",
+            "name": "UPI"
+        },
+        "taxExemption": {
+            "applicable": true,
+            "exemptionCode": "LQBPS",
+            "registrationType": "Composition",
+            "gstNumber": "27ABCDE1234F1Z5",
+            "uin": "",
+            "gstCustomerType": "GSTIN",
+            "registrationDate": null,
+            "placeOfSupply": "MH"
+        },
+        "accountCharacteristic": [
+            {
+                "name": "Segment",
+                "value": "Retail"
+            }
+        ]
+    },
+    "subscriberDetails": {
+        "id": "SUB001",
+        "subscriberMSISDN": "7878787877",
+        "verificationCode": "",
+        "kycType": "EKYC",
+        "isHybrid": "N",
+        "creditLimit": 1000,
+        "cellNumType": "Regular",
+        "brand": "Vodafone",
+        "transferorRelatioshipType": "Blood Relative",
+        "transferorRelatioship": "Son",
+        "isTestSIM": "Y",
+        "oldCircleId": 0,
+        "networkType": "5G",
+        "oldSIMNo": "",
+        "originalActivationDate": "25/08/2026 14:08:55",
+        "subscriberCharacteristic": [
+            {
+                "name": "PlanCategory",
+                "value": "Postpaid"
+            }
+        ],
+        "realizingResource": {
+            "@type": "SIMResource",
+            "simno": "89910012345778901234",
+            "iccId": "99865362386788665435",
+            "imsi": "404101234567890",
+            "msisdn": "7878787877",
+            "simType": "Physical",
+            "simPUK1": "12345678",
+            "simPUK2": "87654321",
+            "simVendor": "Giesecke",
+            "authenticationKi": "KI1234567890",
+            "algoid": "ALG01",
+            "kdbId": "KDB01",
+            "amf": "AMF01",
+            "acSub": "ACS01",
+            "vendorCd": "V001",
+            "brandValue": "Vi",
+            "isDSASIM": "N",
+            "resourceCharacteristic": [
+                {
+                    "name": "SIMSeries",
+                    "value": "4G"
+                }
+            ]
+        }
+    },
+    "mnpDetails": {
+        "@type": "PortIn",
+        "isMNP": "Y",
+        "portInCode": "",
+        "donorOperatorId": "",
+        "upcDate": "13/10/2026",
+        "subscriberAON": 0,
+        "homeCircle": "1",
+        "recipientCircle": "2"
+    },
+    "subscriberExtn": {
+        "acquisitionDate": "25/08/2026 14:08:55",
+        "sourceOfAcquisition": "RetailStore",
+        "subscriberType": "C",
+        "agentName": "Agent001",
+        "agentSalesCode": "AS001",
+        "dealerCode": "DL001",
+        "dealerName": "ABC Telecom",
+        "dealerComments": "",
+        "distributorId": 1001,
+        "distributorCode": "DIST001",
+        "distributorName": "XYZ Distribution",
+        "fosCode": 12345,
+        "fosId": 98765,
+        "fosName": "FOS User",
+        "posCode": "POS001",
+        "posAgentName": "POS Agent",
+        "cafId": 123456789,
+        "cafNumber": "${CAF_NUMBER}",
+        "cafDate": "25/08/2026 14:08:55",
+        "portinCode": "UPC1987",
+        "upcValidity": 7,
+        "billOption": "NA",
+        "mnpBillValue": 0,
+        "lastPaidValue": 0,
+        "retailerId": 2001,
+        "retailerCode": "RTL001",
+        "enterpriseCode": "ENT001",
+        "retailerName": "Retail Store",
+        "premiumNumberCharges": 0,
+        "SubscriberExtnCharacteristic": [
+            {
+                "name": "JourneyType",
+                "value": "Digital"
+            }
+        ]
+    },
+    "payment": [
+        {
+            "paymentType": "deposit",
+            "amount": 199,
+            "paymentMode": "UPI",
+            "collectionSource": "VCONNECT",
+            "paymentDate": "25/08/2026 14:08:55",
+            "paymentReferenceNumber": "PAY12345",
+            "reasonCode": "ACTFEE",
+            "paymentSourceType": "ONLINE",
+            "memoText": "Activation",
+            "paymentSourceId": "SRC001"
+        }
+    ],
+    "productOrderItem": [
+        {
+            "orderItemId": "OI001",
+            "quantity": 1,
+            "action": "ADD",
+            "productOfferingId": "26111215",
+            "productOfferingName": "Vi Max 551",
+            "productStatus": "ACTIVE",
+            "productCharacteristic": [
+                {
+                    "name": "DataBenefit",
+                    "value": "Unlimited"
+                }
+            ],
+            "requestedStartDate": "25/08/2026 14:08:55",
+            "requestedCompletionDate": "25/08/2026 14:08:55",
+            "terminationDate": null,
+            "productOrderItemRelationship": [
+                {
+                    "relationshipType": "Bundle"
+                }
+            ],
+            "prepaidSimexDate": null,
+            "orderCharacteristic": [
+                {
+                    "name": "Channel",
+                    "value": "Retail"
+                }
+            ]
+        }
+    ],
+    "localReferenceAddressDetails": {
+        "firstName": "Manjunath",
+        "middleName": "",
+        "lastName": "Singh",
+        "localReferenceContactDetails": {
+            "phoneNumber": "9988776650",
+            "localReferenceAddressDetails": {
+                "addressType": "Permanent",
+                "careOf": "Sushant Singh",
+                "houseNo": "102",
+                "streetAddress": "Haware Citi",
+                "area": "Kasarwadavali",
+                "landmark": "Haware Citi",
+                "city": "Thane",
+                "district": "Thane",
+                "state": "Maharashtra",
+                "postalCode": "400615",
+                "country": "India",
+                "blockNumber": "A505"
+            }
+        }
+    }
+}

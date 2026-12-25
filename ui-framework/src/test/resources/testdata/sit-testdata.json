@@ -1,0 +1,85 @@
+{
+  "dashboardSearch": {
+    "serviceRequest": "DELS00000053240",
+    "interactionId": "MUM-000000000917",
+	"orderId": "DELO00000004521",
+	"msisdn": "8447228642",
+    "alt_msisdn": "9811918342",
+	"simNumber": "89910273917077008133",
+	"email":"",
+	"iccid": "89910273917077008133",
+	"invalid_msisdn": "7777766666",
+	"invalid_email": "invalid@test.com",
+	"invalid_ent_code": "ENT999999",
+	"invalid_ban": "999999999999",
+	"invalid_customer_id": "CUST999999",
+	"invalid_sim": "8991999999999999999",
+	"invalid_sr_order": "SR999999999",
+	"invalid_invoice": "INV999999999",
+	"invalid_lead_id": "LEAD999999",
+	"invalid_interaction": "INT999999",
+	"baID": "227194581961"
+  },
+  "customerCommunication": {
+    "msisdn": "9878998345",
+    "senderId": "donotreply@vodafoneidea.com",
+    "receiptId": "test@tcs.com",
+    "subject": "low data alert"
+  },
+  "notification": {
+    "templateName": "OTP-SMS-EVENT",
+    "srNumber": "MUM-S00000002251",
+    "otp": "876543"
+  },
+  "cust_type": {
+      "foreign_customer": "9878529179",
+      "suspended_inactive_customer": "9810783892",
+	  "suspended": "8716947509",
+      "active_customer": "9496095942",
+      "vbs_retail_residential_customer": "9082345678",
+	  "non_existing_customer": "9876543210"
+
+    },
+  "pinPuk": {
+      "single_puk_customer": "9082345678",
+      "all_pin_puk_customer": "9082345678",
+      "ir_purge_customer": "9322790710",
+      "service_request_customer": "9082345678",
+      "communication_sms_customer": "9082345678",
+      "visa_extension_customer": "9878529179",
+      "vvip_hni_customer": "9496095942",
+      "authentication_failure_customer": "9496095942",
+      "ims_success_customer": "9082345678",
+      "ims_invalid_detail_customer": "9496095942",
+      "auto_sr_customer": "8447228642",
+      "calling_contact_number": "8716947509",
+      "handset_sim_lost_customer": "9878529179",
+      "ims_server_error_customer": "9082345678"
+  },
+  "serviceRequest": {
+    "default_customer": "8447228642",
+    "happy_mood_customer": "8447228642",
+    "interaction_linkage_customer": "8447228642",
+    "mandatory_tagging_customer": "8447228642",
+    "enterprise_complaint_customer": "9878529179",
+    "enterprise_request_customer": "8447228642",
+    "mandatory_dff_customer": "8447228642",
+    "enquiry_notification_customer": "8447228642",
+    "complaint_notification_customer": "9878529179"
+  },
+  "updateProfile": {
+      "updateContact": "8766516237",
+      "pwdDraft": "9766516237",
+      "pwd": "CHANGE_ME",
+      "success": "7829645904",
+      "temp": "9896515236"
+  },
+  "network": {
+    "hlr_status_customer": "9876551020",
+	"payg_allowed_customer": "9876551020",
+	"payg_not_allowed_customer": "REPLACE_WITH_PAYG_N_CUSTOMER"
+  },
+  "pwdUpdate": {
+    "consumer_customer": "9878767044"
+  }
+}

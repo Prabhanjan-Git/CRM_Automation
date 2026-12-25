@@ -1,0 +1,189 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+	<modelVersion>4.0.0</modelVersion>
+
+	<parent>
+		<groupId>com.crm</groupId>
+		<artifactId>crm-automation</artifactId>
+		<version>1.0</version>
+	</parent>
+	<packaging>jar</packaging>
+	<groupId>com.crm</groupId>
+	<artifactId>api-framework</artifactId>
+	<version>1.0-SNAPSHOT</version>
+
+
+	<properties>
+		<maven.compiler.source>1.8</maven.compiler.source>
+		<maven.compiler.target>1.8</maven.compiler.target>
+		<allure.version>2.35.3</allure.version>
+		<cucumber.version>7.15.0</cucumber.version>
+		<restassured.version>5.4.0</restassured.version>
+		<jackson.version>2.15.2</jackson.version>
+	</properties>
+
+	<dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>io.qameta.allure</groupId>
+				<artifactId>allure-bom</artifactId>
+				<version>${allure.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
+
+	<dependencies>
+
+
+		<!-- Common module-->
+		<dependency>
+			<groupId>com.crm</groupId>
+			<artifactId>common</artifactId>
+			<version>1.0</version>
+		</dependency>
+
+		<!-- ✅ REST ASSURED -->
+		<dependency>
+			<groupId>io.rest-assured</groupId>
+			<artifactId>rest-assured</artifactId>
+			<version>${restassured.version}</version>
+		</dependency>
+
+		<!-- ✅ JSON PATH -->
+		<dependency>
+			<groupId>io.rest-assured</groupId>
+			<artifactId>json-path</artifactId>
+			<version>${restassured.version}</version>
+		</dependency>
+
+		<!-- ✅ CUCUMBER -->
+		<dependency>
+			<groupId>io.cucumber</groupId>
+			<artifactId>cucumber-java</artifactId>
+			<version>${cucumber.version}</version>
+		</dependency>
+
+		<dependency>
+			<groupId>io.cucumber</groupId>
+			<artifactId>cucumber-junit</artifactId>
+			<version>${cucumber.version}</version>
+		</dependency>
+
+		<!-- ✅ JUNIT -->
+		<dependency>
+			<groupId>junit</groupId>
+			<artifactId>junit</artifactId>
+			<version>4.13.2</version>
+			<scope>test</scope>
+		</dependency>
+
+		<!-- ✅ JACKSON (JSON PARSING) -->
+		<dependency>
+			<groupId>com.fasterxml.jackson.core</groupId>
+			<artifactId>jackson-databind</artifactId>
+			<version>${jackson.version}</version>
+		</dependency>
+
+
+		<!-- ✅ EXTENT REPORTS (OPTIONAL BUT ENTERPRISE) -->
+		<dependency>
+			<groupId>tech.grasshopper</groupId>
+			<artifactId>extentreports-cucumber7-adapter</artifactId>
+			<version>1.14.0</version>
+		</dependency>
+
+		<!-- ✅ JSON SCHEMA VALIDATION -->
+		<dependency>
+			<groupId>io.rest-assured</groupId>
+			<artifactId>json-schema-validator</artifactId>
+			<version>5.4.0</version>
+		</dependency>
+
+
+		<!-- ✅ Allure -->
+		<dependency>
+			<groupId>io.qameta.allure</groupId>
+			<artifactId>allure-cucumber7-jvm</artifactId>
+			<scope>test</scope>
+		</dependency>
+
+		<!-- Postgress SQL-->
+		<dependency>
+			<groupId>org.postgresql</groupId>
+			<artifactId>postgresql</artifactId>
+			<version>42.7.5</version>
+		</dependency>
+
+
+	</dependencies>
+
+	<build>
+
+
+		<resources>
+			<resource>
+				<directory>src/main/resources</directory>
+			</resource>
+		</resources>
+
+
+		<plugins>
+
+			<!-- ✅ MAVEN COMPILER -->
+			<plugin>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<version>3.11.0</version>
+				<configuration>
+					<source>${maven.compiler.source}</source>
+					<target>${maven.compiler.target}</target>
+				</configuration>
+			</plugin>
+
+			<!-- ✅ SUITE EXECUTION -->
+			<plugin>
+				<artifactId>maven-surefire-plugin</artifactId>
+				<version>3.2.5</version>
+				<configuration>
+
+					<!-- ✅ RUNNER -->
+					<includes>
+						<include>**/TestRunner.java</include>
+					</includes>
+
+					<!-- ✅ PARALLEL EXECUTION -->
+					<parallel>methods</parallel>
+					<threadCount>3</threadCount>
+
+					<!-- ✅ ENV SUPPORT -->
+					<systemPropertyVariables>
+						<env>${env}</env>
+					</systemPropertyVariables>
+
+				</configuration>
+			</plugin>
+
+			<plugin>
+				<groupId>io.qameta.allure</groupId>
+				<artifactId>allure-maven</artifactId>
+				<version>3.0.2</version>
+
+				<configuration>
+					<resultsDirectory>
+						${project.basedir}/target/allure-results
+					</resultsDirectory>
+
+					<reportDirectory>
+						${project.build.directory}/site/allure-maven-plugin
+					</reportDirectory>
+				</configuration>
+			</plugin>
+
+
+		</plugins>
+	</build>
+
+</project>

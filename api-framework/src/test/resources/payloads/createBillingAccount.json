@@ -1,0 +1,70 @@
+{
+  "commonServiceData": {
+    "channelId": "11",
+    "circleId": "2",
+    "serviceName": "createBillingAccount",
+    "requestId": "${BILLING_REQUEST_ID}"
+  },
+  "accountDetails": {
+    "custId": "${CUST_ID}",
+    "accountName": "${ACCOUNT_NAME}",
+    "billCycleId": "15",
+    "billLanguageId": "11",
+    "billMediaId": "10",
+    "riskCategoryId": "HR",
+    "creditClassId": "1",
+    "chargePatternId": "101",
+    "creditLimit": "3235303030",
+    "creditLimitTypeId": "1000",
+    "currencyCode": "26",
+    "deliveryMode": "2",
+    "registeredEmailId": "${REGISTERED_EMAIL_HEX}",
+    "alternateEmailId": "${ALTERNATE_EMAIL_HEX}",
+    "billable": "true",
+    "creditStatusId": "1",
+    "externalRefId": "${ACCOUNT_EXTERNAL_REF_ID}",
+    "remarks": "Primary billing account for postpaid services",
+    "gstRegTypeId": "524547",
+    "gstNumber": "323741424344453132333446315a35",
+    "uin": "123456789",
+    "gstCustType": "423243",
+    "gstRegDate": "323032342d30312d3134",
+    "gstPos": "4d48",
+    "paymentMethodId": "1",
+    "dunningExclusionFlag": "false",
+    "paymentMode": "CASH",
+    "taxExemptionFlag": "false",
+    "taxExemptionCode": "NA",
+    "dunningId": "2001",
+    "statusCode": "ACTIVE",
+    "statusReasonCode": "NEW_ACCOUNT",
+    "billingCharacteristics": [
+      {
+        "name": "PaperBillRequired",
+        "valueType": "Boolean",
+        "value": "false"
+      },
+      {
+        "name": "AccountCategory",
+        "valueType": "String",
+        "value": "Postpaid"
+      }
+    ],
+    "relatedAccounts": [
+      {
+        "associatedAccId": "7000011111",
+        "associationType": "PAR-CHD"
+      }
+    ]
+  },
+  "contact": {
+    "contactId": "3137",
+    "externalRefId": "600001",
+    "contactRole": "Testing"
+  },
+  "address": {
+    "addressId": "26",
+    "externalRefId": "500001",
+    "addressType": "Testing"
+  }
+}

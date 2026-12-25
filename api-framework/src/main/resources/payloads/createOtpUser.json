@@ -1,0 +1,42 @@
+{
+	"applicationName": "Postpaid Mobility CRM OM",
+	"userDetails": {
+		"firstName": "$FIRST_NAME",
+		"middleName": "",
+		"lastName": "$LAST_NAME",
+		"userName": "$USER_NAME",
+		"emailId": "$EMAIL",
+		"vfUid": "",
+		"msisdn": "$PHONE_NUMBER",
+		"organization": "Vodafone Idea Limited",
+		"userType": "Agent",
+		"circles": [
+			{
+				"circleId": "2"
+			}
+		],
+		"roles": [
+			{
+				"role": "Store Agent"
+			},
+			{
+				"role": "Store Manager"
+			}
+		],
+		"isADFSAuthenabled": "Y",
+		"shortName": "RSHARMA",
+		"otp": "Y",
+		"primaryGroupSubGroup": {
+			"group": "VMS_Agent_MiniStore_GaneshTelecomTTS382",
+			"subGroup": "VMS",
+			"role": "Store Agent"
+		},
+		"groupSubGroupDetails": [
+			{
+				"group": "UPE Retail Mini Store Manager",
+				"subGroup": "VMS_UPE_KARISHMA TELECOM_LKO",
+				"role": "Store Manager"
+			}
+		]
+	}
+}

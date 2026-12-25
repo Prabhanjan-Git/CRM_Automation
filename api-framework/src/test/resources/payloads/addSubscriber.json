@@ -1,0 +1,177 @@
+{
+	"subscriberDetails": {
+		"billingAccId": "${BILLING_ACCOUNT_ID}",
+		"custId": "${CUSTOMER_ID}",
+		"originalActivationDate": "${ACTIVATION_DATE}",
+		"activationType": "New Activation",
+		"isPremiumNumber": false,
+		"isPrimary": false,
+		"priorityClassCode": "${PRIORITY_CLASS}",
+		"treatmentClassCode": "${TREATMENT_CLASS}",
+		"subscriberType": "${SUBSCRIBER_TYPE}",
+		"kycType": "EKYC",
+		"isHybrid": false,
+		"isAddOn": false,
+		"creditLimit": 10000,
+		"crdtLmtSegId": 1000,
+		"cellNumType": "Regular",
+		"description": "New postpaid subscriber",
+		"dndFlag": false,
+		"dndType": "Partial",
+		"donOperCircleId": 12,
+		"donorOperatorName": "Airtel",
+		"brand": "Vodafone",
+		"isFamily": false,
+		"isRed": false,
+		"isMNP": false,
+		"isPreToPost": false,
+		"isVPO": false,
+		"oldCircleId": "2",
+		"networkType": "5G",
+		"externalRefNum": "${SUBSCRIBER_EXTERNAL_REF}",
+		"cugCommunityId": "CUG10001",
+		"familyMemberShip": "Primary",
+		"arpu": 799,
+		"primaryMsisdn": "${PRIMARY_MSISDN_HEX}",
+		"status": "ACTIVE",
+		"subStatus": "NORMAL",
+		"statusReasonCode": "ACT_SUCCESS",
+		"subscriberExtn": {
+			"cafId": 700011,
+			"cafNumber": "${CAF_NUMBER}",
+			"cafDate": "${CAF_DATE}",
+			"orderId": "${ORDER_ID}",
+			"existingSimNumber": "${EXISTING_SIM_HEX}",
+			"portinCode": "UPC12345",
+			"upcValidity": 7,
+			"doAuthSignatoryName": "52616d657368204b756d6172",
+			"doAuthSignatoryEmailId": "72616d65736840646f6e6f722e636f6d",
+			"doAuthSignatoryNumber": "9123456780",
+			"billOption": "NA",
+			"mnpBillValue": 1200,
+			"lastPaidValue": 1000,
+			"simPUK1": "11223344",
+			"simPUK2": "44332211",
+			"cposCostCntrId": 501,
+			"cposCostCntrName": "Mumbai_CC",
+			"deviceType": "Mobile",
+			"model": "iPhone 15",
+			"retailerId": 3001,
+			"retailerCode": "RTL3001",
+			"retailerName": "Vi Store Andheri",
+			"distributorCode": "DST1001",
+			"distributorId": 2001,
+			"distributorName": "Mumbai Distributor",
+			"dealerCode": "DLR9001",
+			"dealerName": "Andheri Dealer",
+			"nucleusCode": "NUC1001",
+			"posCode": "POS5001",
+			"posName": "Andheri POS",
+			"dealerComments": "Documents verified",
+			"consentReq": true,
+			"noOfFormsInGroup": 1,
+			"familyActSubType": "New",
+			"postpaidIWRNo": "RCPT10001",
+			"ackReceiptNo": "ACK10001",
+			"manualReceiptNo": "MAN10001",
+			"premiumNumberCharges": 0,
+			"cposGroupId": 4001,
+			"agentName": "Amit Sharma",
+			"agentSalesCode": "AGT4001",
+			"delinkedCustId": null,
+			"delinkedBAid": null,
+			"clusterId": "CLST001",
+			"dsaCode": "DSA101",
+			"dseCode": "DSE202",
+			"dsaName": "DSA Mumbai",
+			"dseName": "DSE Andheri",
+			"form60": "N",
+			"fosCode": "FOS001",
+			"fosId": 101,
+			"fosName": "Rohit Verma",
+			"LclRefVrfncalldone": "Y",
+			"mltpleConnOpeCount": "1",
+			"nameOfTeleCaller": "Neha Singh",
+			"disconnectionReason": "NA",
+			"handsetIMEINumber": "333536373839313233343536373839",
+			"cloudTelephonyVariant": "Cloud Telephony Mobile",
+			"cloudTelephonyAccessNumber": "02241234567"
+		},
+		"subscriberResources": {
+			"imsi": "${IMSI_HEX}",
+			"msisdn": "${RESOURCE_MSISDN_HEX}",
+			"simCardNum": "${SIM_CARD_HEX}",
+			"simType": "Physical",
+			"emailId": "${SUBSCRIBER_EMAIL_HEX}"
+		},
+		"subscriberCharacteristics": [
+			{
+				"name": "CustomerCategory",
+				"valueType": "String",
+				"value": "Postpaid"
+			}
+		]
+	},
+	"contactDetails": [
+		{
+			"contactId": "${CONTACT_ID}",
+			"externalRefId": 888001,
+			"contactRole": "PRIMARY"
+		}
+	],
+	"addresses": [
+		{
+			"addressId": "${ADDRESS_ID}",
+			"externalRefId": 777001,
+			"addressType": "B"
+		}
+	],
+	"subscriptions": [
+		{
+			"productOfferId": 11001,
+			"productName": "Vi Max Postpaid 799",
+			"parentProductId": 0,
+			"listPrice": 799,
+			"netPrice": 799,
+			"nrcTotal": 0,
+			"mrcTotal": 799,
+			"isProrate": true,
+			"isAdvanceRental": false,
+			"productType": "CFS-Package",
+			"upFrontCharges": 0,
+			"isServiceBundle": true,
+			"quantity": 1,
+			"dealId": 20001,
+			"dealName": "New Year Deal",
+			"discountamount": 100,
+			"discountPercentage": 10,
+			"iscontract": true,
+			"contractId": 30001,
+			"contractStartDate": "2026-02-12T12:45:30",
+			"contractEndDate": "2026-02-12T12:45:30",
+			"contractTerm": 365,
+			"productCharacteristics": [
+				{
+					"name": "DataBenefit",
+					"valueType": "String",
+					"value": "Unlimited"
+				}
+			],
+			"networkServices": [
+				{
+					"networkProductId": "${NETWORK_PID}",
+					"serviceName": "HLR Provisioning",
+					"serviceType": "HLR",
+					"svlCode": "HLR001",
+					"serviceCharacteristics": [
+						{
+							"name": "ProvisioningMode",
+							"valueType": "String",
+							"value": "Auto"
+						}
+					]
+				}
+			]
+		}
+	]
+}

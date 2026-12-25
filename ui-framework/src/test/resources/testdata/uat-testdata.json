@@ -1,0 +1,18 @@
+{
+  "dashboardSearch": {
+    "serviceRequest": "UAT-S00000050218",
+    "interactionId": "UAT-000000000917",
+    "msisdn": "9878998000"
+  },
+  "customerCommunication": {
+    "msisdn": "9878998000",
+    "senderId": "donotreply@vodafoneidea.com",
+    "receiptId": "uat@tcs.com",
+    "subject": "low data alert"
+  },
+  "notification": {
+    "templateName": "OTP-SMS-EVENT-UAT",
+    "srNumber": "UAT-S00000002251",
+    "otp": "876543"
+  }
+}

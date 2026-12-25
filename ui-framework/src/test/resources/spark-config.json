@@ -1,0 +1,8 @@
+{
+  "theme": "dark",
+  "documentTitle": "Mobility CRM Automation Report",
+  "reportName": "Client Test Execution Dashboard",
+  "encoding": "utf-8",
+  "timelineEnabled": true,
+  "protocol": "https"
+}

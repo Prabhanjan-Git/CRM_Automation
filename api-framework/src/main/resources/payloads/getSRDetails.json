@@ -1,0 +1,7 @@
+{
+	"externalReferenceId": "${EXTERNAL_REFERENCE_ID}",
+	"srNumber": "${SR_NUMBER}",
+	"srType": "${SR_TYPE}",
+	"srSubType": "${SR_SUB_TYPE}",
+	"srSubSubType": "${SR_SUB_SUB_TYPE}"
+}

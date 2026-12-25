@@ -1,0 +1,20 @@
+{
+  "transactionId": "${transactionId}",
+  "resourceCategoryId": "",
+  "usageState": "",
+  "@type": "${resourceType}",
+  "resourcepartyId": "",
+  "resourceId": "",
+  "fields": "",
+  "circleId": "${circleId}",
+  "resourceValue": "${resourceValue}",
+  "attributeFilter": [
+    {
+      "fieldName": "isBrand",
+      "value": "VODAFONE"
+    }
+  ],
+  "fromSeries": "",
+  "toSeries": "",
+  "channelType": "NEO"
+}
